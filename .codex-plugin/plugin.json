@@ -1,6 +1,6 @@
 {
   "name": "codex-work",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A read-only Work page in Codex desktop: GitLab, GitHub and Linear issues, merge requests and pipelines.",
   "author": {
     "name": "Luu Khoa Hoc",
