@@ -1,0 +1,38 @@
+{
+  "name": "codex-work",
+  "version": "0.1.0",
+  "description": "A read-only Work page in Codex desktop: GitLab, GitHub and Linear issues, merge requests and pipelines.",
+  "author": {
+    "name": "Luu Khoa Hoc",
+    "url": "https://github.com/LuuKhoaHoc"
+  },
+  "homepage": "https://github.com/LuuKhoaHoc/codex-work-plugin",
+  "repository": "https://github.com/LuuKhoaHoc/codex-work-plugin",
+  "license": "MIT",
+  "keywords": [
+    "gitlab",
+    "github",
+    "linear",
+    "issues",
+    "merge-requests",
+    "pipelines",
+    "board"
+  ],
+  "interface": {
+    "displayName": "Work",
+    "shortDescription": "A read-only Work page in Codex desktop: GitLab, GitHub and Linear issues, merge requests and pipelines.",
+    "longDescription": "Adds a Work page to the Codex desktop sidebar with your trackers' issues (list, board, timeline), merge requests (overview, changes, commits, pipeline) and pipelines. View only: the runtime allows GET requests (and Linear GraphQL queries) and refuses anything that writes. Links open in Codex's built-in browser, Shift/Ctrl+click opens the system browser. Uses your glab/gh login or a token from an environment variable. Linux; needs the codex-panels runtime (scripts/install.sh).",
+    "developerName": "Luu Khoa Hoc",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://github.com/LuuKhoaHoc/codex-work-plugin",
+    "defaultPrompt": [
+      "Summarise the merge request I added from Work",
+      "What is blocking the issues I added from Work?"
+    ],
+    "brandColor": "#10A37F",
+    "screenshots": []
+  }
+}

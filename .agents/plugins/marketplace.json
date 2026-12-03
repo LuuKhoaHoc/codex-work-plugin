@@ -1,0 +1,20 @@
+{
+  "name": "codex-work-plugin",
+  "interface": {
+    "displayName": "Work"
+  },
+  "plugins": [
+    {
+      "name": "codex-work",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
